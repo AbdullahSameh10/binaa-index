@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مؤشر البناء — أسعار مواد البناء في الإسكندرية اليوم</title>
+<meta name="description" content="متوسط أسعار 12 مادة من 24 موردًا في المكس والعامرية والمنتزه، شامل النقل داخل المدينة، ويُحدَّث قبل العاشرة صباحًا كل يوم عمل.">
+<meta name="theme-color" content="#F0F2ED">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F0F2ED'/%3E%3Crect x='8' y='8' width='16' height='16' fill='%23A63D2A'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="plex-400-ar.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="plex-700-ar.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="plex-400-lat.woff2" crossorigin>
+<style>
+@font-face{font-family:Plex;font-weight:400;font-display:optional;src:url(plex-400-ar.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+@font-face{font-family:Plex;font-weight:400;font-display:optional;src:url(plex-400-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2190-2193,U+2212}
+@font-face{font-family:Plex;font-weight:700;font-display:optional;src:url(plex-700-ar.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+@font-face{font-family:Plex;font-weight:700;font-display:optional;src:url(plex-700-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2190-2193,U+2212}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#F0F2ED;--ink:#121A15;--mut:#5F6862;--hair:#D5D9D0;--hair2:#E6E9E1;--brick:#A63D2A;--green:#1F6B4E}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:Plex,"Noto Sans Arabic",Tahoma,sans-serif;
+ font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;font-size:16px}
+.wrap{max-width:1600px;margin:0 auto;padding:0 80px}
+/* header */
+.hdr{border-bottom:1px solid var(--hair)}
+.bar{height:77px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:14px}
+.mark{width:12px;height:12px;background:var(--brick);flex:none}
+.brand b{font-size:21px;font-weight:700;letter-spacing:-.2px}
+nav{display:flex;gap:34px;margin-inline-start:44px;font-size:13.5px;color:var(--mut)}
+nav .on{color:var(--ink);font-weight:700}
+.meta{display:flex;align-items:center;gap:16px;font-size:12.5px;color:var(--mut)}
+.live{display:flex;align-items:center;gap:8px;border:1px solid var(--hair);background:#fff;border-radius:99px;padding:5px 14px;color:var(--ink);font-weight:700;font-size:12.5px}
+.live i{width:6px;height:6px;border-radius:50%;background:var(--green);display:block}
+/* hero */
+.hero{display:grid;grid-template-columns:690px 1fr;gap:40px;align-items:start;margin-top:34px}
+.copy{padding-top:0}
+.eyebrow{font-size:12.5px;color:var(--mut);margin-bottom:22px}
+h1{font-size:47px;line-height:1.14;font-weight:700;letter-spacing:-.8px}
+.lead{margin-top:16px;font-size:15.5px;line-height:1.72;color:#3C463F}
+.acts{display:flex;gap:14px;margin-top:19px}
+.btn{height:42px;display:inline-flex;align-items:center;padding:0 24px;background:var(--ink);color:#fff;font-size:14px;font-weight:700;border-radius:2px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--hair);font-weight:400;font-size:13.5px}
+.panel{height:278px;background:#fff;border:1px solid var(--hair);padding:22px 24px;position:relative}
+.top{display:flex;justify-content:space-between;align-items:flex-start}
+.plabel{font-size:11.5px;color:var(--mut)}
+.big{font-size:46px;font-weight:700;letter-spacing:-1px;line-height:1;margin-top:6px}
+.delta{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:11.5px;color:var(--mut)}
+.pill{background:#EAF2EC;color:var(--green);font-weight:700;font-size:15px;padding:3px 10px;border-radius:2px;display:flex;align-items:center;gap:6px}
+.pill svg{display:block}
+.micro{text-align:left;font-size:11px;color:var(--mut)}
+.micro b{display:block;font-size:12.5px;font-weight:700;color:var(--brick);margin-top:4px}
+.chart{position:absolute;left:24px;right:24px;bottom:44px;height:92px}
+.grid{position:absolute;left:0;right:0;height:1px;background:var(--hair2)}
+.axis{position:absolute;left:24px;right:24px;bottom:26px;display:flex;justify-content:space-between;font-size:10px;color:var(--mut);direction:ltr}
+.pfoot{position:absolute;left:24px;right:24px;bottom:8px;text-align:left;font-size:11.5px;color:var(--mut)}
+/* kpis */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);height:68px;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);margin-top:16px}
+.kpi{padding:11px 20px;border-inline-start:1px solid var(--hair2)}
+.kpi:first-child{border-inline-start:0}
+.kpi b{display:block;font-size:23px;font-weight:700;letter-spacing:-.3px}
+.kpi span{font-size:11.5px;color:var(--mut)}
+/* section */
+.sec{display:flex;align-items:center;justify-content:space-between;height:40px;margin-top:12px}
+.sec .t{display:flex;align-items:baseline;gap:16px}
+h2{font-size:19px;font-weight:700}
+.sec .s{font-size:12px;color:var(--mut)}
+.sec .l{display:flex;align-items:center;gap:10px}
+.chip{border:1px solid var(--hair);background:#fff;border-radius:99px;padding:5px 13px;font-size:12.5px;color:var(--mut)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:700}
+.more{font-size:12px;color:var(--mut);margin-inline-start:14px}
+/* table */
+.tbl{margin-top:4px;font-size:13.5px}
+.row{display:grid;grid-template-columns:300px 150px 150px 100px 240px 320px 180px;height:33px}
+.row.h{height:32px}
+.c{line-height:32px;padding:0 16px;white-space:nowrap;overflow:hidden;border-bottom:1px solid var(--hair2)}
+.c.h{line-height:32px;border-bottom:0;background:#E9ECE4;font-size:11.5px;color:var(--mut);border-bottom:0}
+.c.z{background:#F7F8F4}
+.c.price{font-weight:700;font-size:14px}
+.c.delta{font-weight:700;font-size:12.5px}
+.c.unit,.c.supp{color:var(--mut);font-size:12px}
+.c.spk svg{display:block;margin-top:7px}
+.c.avail{font-size:11.5px}
+.c.avail i{width:6px;height:6px;border-radius:50%;display:inline-block;margin-inline-end:7px;vertical-align:middle}
+/* footer */
+.ftr{border-top:1px solid var(--hair);margin-top:21px}
+.ftr .bar{height:59px;font-size:12px;color:var(--mut)}
+@media(max-width:900px){
+ .wrap{padding:0 20px}
+ .bar{height:62px}
+ nav{display:none}
+ .hero{grid-template-columns:1fr;gap:22px;margin-top:22px}
+ h1{font-size:31px;letter-spacing:-.4px;line-height:1.18}
+ .lead{font-size:14.5px;margin-top:12px}
+ .lead br{display:none}
+ .acts{margin-top:16px}
+ .panel{height:auto;padding:18px}
+ .big{font-size:38px}
+ .chart,.axis,.pfoot{position:static}
+ .chart{margin-top:16px;height:80px}
+ .axis{margin-top:6px}
+ .pfoot{margin-top:10px}
+ .kpis{grid-template-columns:1fr 1fr;height:auto;margin-top:14px}
+ .kpi{padding:10px 14px;border-bottom:1px solid var(--hair2)}
+ .kpi:nth-child(3),.kpi:nth-child(4){border-bottom:0}
+ .sec{height:auto;margin-top:14px;flex-wrap:wrap;gap:10px}
+ .sec .l{flex-wrap:wrap}
+ .more{margin-inline-start:0}
+ .tbl{margin-top:6px}
+ .row.h{height:auto}
+ .c.h{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .row{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:12px 2px;border-bottom:1px solid var(--hair2)}
+ .c{height:auto;line-height:1.45;padding:0;border:0;white-space:normal;overflow:visible;background:transparent!important}
+ .c.mat{grid-column:1;grid-row:1;font-size:15px}
+ .c.price{grid-column:2;grid-row:1;font-size:16px;text-align:left}
+ .c.unit{grid-column:1;grid-row:2}
+ .c.delta{grid-column:2;grid-row:2;text-align:left;font-size:13px}
+ .c.supp{grid-column:1;grid-row:3}
+ .c.avail{grid-column:2;grid-row:3;text-align:left}
+ .c.spk{display:none}
+ .ftr{margin-top:16px}
+ .ftr .bar{height:auto;padding:16px 0;flex-wrap:wrap;gap:6px;font-size:11.5px}
+}
+</style>
+</head>
+<body>
+<header class="hdr"><div class="wrap bar">
+  <div class="brand"><span class="mark" aria-hidden="true"></span><b>مؤشر البناء</b>
+    <nav aria-label="التنقل الرئيسي"><span class="on">الأسعار اليوم</span><span>الموردون</span><span>التقارير</span><span>الاشتراك</span></nav>
+  </div>
+  <div class="meta"><span class="live"><i aria-hidden="true"></i>مباشر</span><span>09:42</span><span>آخر تحديث</span></div>
+</div></header>
+
+<main>
+  <section class="hero wrap">
+    <div class="copy">
+      <p class="eyebrow">تحديث صباحي · الأربعاء 9 ديسمبر 2026</p>
+      <h1>أسعار مواد البناء<br>في الإسكندرية، اليوم</h1>
+      <p class="lead">متوسط أسعار 12 مادة من 24 موردًا في المكس والعامرية والمنتزه،<br>شامل النقل داخل المدينة، ومحدَّث قبل العاشرة صباحًا كل يوم عمل.</p>
+      <div class="acts"><span class="btn">افتح جدول الأسعار</span><span class="btn ghost">اشترك في التحديث</span></div>
+    </div>
+    <div class="panel">
+      <div class="top">
+        <div>
+          <p class="plabel">مؤشر البناء — 12 مادة</p>
+          <p class="big">1,284.6</p>
+          <p class="delta"><span class="pill"><svg width="9" height="8" viewBox="0 0 9 8" aria-hidden="true"><path d="M4.5 0L9 8H0z" fill="#1F6B4E"/></svg><span dir="ltr">+1.4%</span></span><span>مقارنة بأمس</span></p>
+        </div>
+        <div class="micro">أكبر ارتفاع اليوم<b>رمل مغسول <bdi dir="ltr">+2.1%</bdi></b></div>
+      </div>
+      <div class="chart">
+        <div class="grid" style="top:0"></div><div class="grid" style="top:46px"></div><div class="grid" style="top:91px"></div>
+        <svg width="662" height="92" viewBox="0 0 662 92" aria-hidden="true" focusable="false" style="position:absolute;left:0;top:0"><path d="M0.0 90.0 L50.9 74.4 L101.8 82.2 L152.8 55.0 L203.7 62.7 L254.6 43.3 L305.5 51.1 L356.5 27.7 L407.4 16.0 L458.3 31.6 L509.2 19.9 L560.2 4.3 L611.1 12.1 L662.0 2.0 L662.0 92 L0 92 Z" fill="#1F6B4E" opacity="0.10"/><path d="M0.0 90.0 L50.9 74.4 L101.8 82.2 L152.8 55.0 L203.7 62.7 L254.6 43.3 L305.5 51.1 L356.5 27.7 L407.4 16.0 L458.3 31.6 L509.2 19.9 L560.2 4.3 L611.1 12.1 L662.0 2.0" fill="none" stroke="#1F6B4E" stroke-width="1.6" stroke-linejoin="round"/><circle cx="662.0" cy="2.0" r="2.8" fill="#1F6B4E"/></svg>
+      </div>
+      <div class="axis"><span>26 نوفمبر</span><span>3 ديسمبر</span><span>9 ديسمبر</span></div>
+      <div class="pfoot">أعلى <bdi dir="ltr">1,301</bdi> · أدنى <bdi dir="ltr">1,262</bdi> · متوسط النقل <bdi dir="ltr">1.9%</bdi></div>
+    </div>
+  </section>
+
+  <section class="kpis wrap" aria-label="ملخص اليوم">
+    <div class="kpi"><b>12</b><span>مادة متابعة يوميًا</span></div>
+    <div class="kpi"><b>24</b><span>موردًا في الشبكة</span></div>
+    <div class="kpi"><b style="color:#1F6B4E"><bdi dir="ltr">+1.4%</bdi></b><span>تغير المؤشر اليوم</span></div>
+    <div class="kpi"><b>09:42</b><span>آخر تحديث صباحي</span></div>
+  </section>
+
+  <section class="sec wrap" aria-labelledby="tbl-h">
+    <div class="t"><h2 id="tbl-h">أسعار اليوم</h2><span class="s">الأربعاء 9 ديسمبر · 12 مادة · 5 مناطق</span></div>
+    <div class="l"><span class="chip on">الإسكندرية</span><span class="chip">البحيرة</span><span class="chip">القاهرة</span><span class="chip">الغربية</span><span class="more">كل المواد ←</span></div>
+  </section>
+
+  <div class="tbl wrap" role="table" aria-labelledby="tbl-h">
+    <div class="row h" role="row">
+      <div class="c h" role="columnheader">المادة</div><div class="c h" role="columnheader">الوحدة</div>
+      <div class="c h" role="columnheader">متوسط السعر</div><div class="c h" role="columnheader">التغير</div>
+      <div class="c h" role="columnheader">آخر 10 أيام</div><div class="c h" role="columnheader">المورد</div>
+      <div class="c h" role="columnheader">التوفر</div>
+    </div>
+      <div class="row" role="row">
+        <div class="c mat" role="rowheader">حديد تسليح 12 مم</div><div class="c unit" role="cell">طن</div>
+        <div class="c price" role="cell"><bdi dir="ltr">38,400</bdi></div>
+        <div class="c delta" role="cell" style="color:#A63D2A"><bdi dir="ltr">+1.2%</bdi></div>
+        <div class="c spk" role="cell"><svg width="228" height="20" viewBox="0 0 228 20" aria-hidden="true" focusable="false"><path d="M0.0 18.0 L20.7 16.0 L41.5 17.0 L62.2 14.0 L82.9 12.0 L103.6 13.0 L124.4 10.0 L145.1 8.0 L165.8 9.0 L186.5 6.0 L207.3 4.0 L228.0 2.0" fill="none" stroke="#A63D2A" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <div class="c supp" role="cell">المكس · مستودع النصر</div>
+        <div class="c avail" role="cell" style="color:#1F6B4E"><i style="background:#1F6B4E"></i>متوفر</div>
+      </div>
+      <div class="row" role="row">
+        <div class="c mat z" role="rowheader">حديد تسليح 16 مم</div><div class="c unit z" role="cell">طن</div>
+        <div class="c price z" role="cell"><bdi dir="ltr">37,900</bdi></div>
+        <div class="c delta z" role="cell" style="color:#A63D2A"><bdi dir="ltr">+0.8%</bdi></div>
+        <div class="c spk z" role="cell"><svg width="228" height="20" viewBox="0 0 228 20" aria-hidden="true" focusable="false"><path d="M0.0 18.0 L20.7 16.0 L41.5 17.0 L62.2 14.0 L82.9 12.0 L103.6 13.0 L124.4 10.0 L145.1 8.0 L165.8 9.0 L186.5 6.0 L207.3 4.0 L228.0 2.0" fill="none" stroke="#A63D2A" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <div class="c supp z" role="cell">المكس · مستودع النصر</div>
+        <div class="c avail z" role="cell" style="color:#1F6B4E"><i style="background:#1F6B4E"></i>متوفر</div>
+      </div>
+      <div class="row" role="row">
+        <div class="c mat" role="rowheader">أسمنت بورتلاندي</div><div class="c unit" role="cell">شيكارة 50 كجم</div>
+        <div class="c price" role="cell"><bdi dir="ltr">118</bdi></div>
+        <div class="c delta" role="cell" style="color:#5F6862"><bdi dir="ltr">0.0%</bdi></div>
+        <div class="c spk" role="cell"><svg width="228" height="20" viewBox="0 0 228 20" aria-hidden="true" focusable="false"><path d="M0.0 18.0 L20.7 18.0 L41.5 18.0 L62.2 18.0 L82.9 18.0 L103.6 18.0 L124.4 18.0 L145.1 18.0 L165.8 18.0 L186.5 18.0 L207.3 18.0 L228.0 18.0" fill="none" stroke="#5F6862" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <div class="c supp" role="cell">العامرية · مجموعة الصفا</div>
+        <div class="c avail" role="cell" style="color:#1F6B4E"><i style="background:#1F6B4E"></i>متوفر</div>
+      </div>
+      <div class="row" role="row">
+        <div class="c mat z" role="rowheader">أسمنت أبيض</div><div class="c unit z" role="cell">شيكارة 50 كجم</div>
+        <div class="c price z" role="cell"><bdi dir="ltr">164</bdi></div>
+        <div class="c delta z" role="cell" style="color:#1F6B4E"><bdi dir="ltr">−0.6%</bdi></div>
+        <div class="c spk z" role="cell"><svg width="228" height="20" viewBox="0 0 228 20" aria-hidden="true" focusable="false"><path d="M0.0 2.0 L20.7 4.1 L41.5 3.1 L62.2 6.3 L82.9 8.4 L103.6 7.3 L124.4 10.5 L145.1 12.7 L165.8 11.6 L186.5 14.8 L207.3 16.9 L228.0 18.0" fill="none" stroke="#1F6B4E" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <div class="c supp z" role="cell">العامرية · مجموعة الصفا</div>
+        <div class="c avail z" role="cell" style="color:#1F6B4E"><i style="background:#1F6B4E"></i>متوفر</div>
+      </div>
+      <div class="row" role="row">
+        <div class="c mat" role="rowheader">رمل مغسول</div><div class="c unit" role="cell">م³</div>
+        <div class="c price" role="cell"><bdi dir="ltr">340</bdi></div>
+        <div class="c delta" role="cell" style="color:#A63D2A"><bdi dir="ltr">+2.1%</bdi></div>
+        <div class="c spk" role="cell"><svg width="228" height="20" viewBox="0 0 228 20" aria-hidden="true" focusable="false"><path d="M0.0 18.0 L20.7 16.0 L41.5 17.0 L62.2 14.0 L82.9 12.0 L103.6 13.0 L124.4 10.0 L145.1 8.0 L165.8 9.0 L186.5 6.0 L207.3 4.0 L228.0 2.0" fill="none" stroke="#A63D2A" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <div class="c supp" role="cell">المنتزه · تشطيبات الدلتا</div>
+        <div class="c avail" role="cell" style="color:#8A6414"><i style="background:#8A6414"></i>كمية محدودة</div>
+      </div>
+      <div class="row" role="row">
+        <div class="c mat z" role="rowheader">زلط مقاس 1</div><div class="c unit z" role="cell">م³</div>
+        <div class="c price z" role="cell"><bdi dir="ltr">395</bdi></div>
+        <div class="c delta z" role="cell" style="color:#A63D2A"><bdi dir="ltr">+1.4%</bdi></div>
+        <div class="c spk z" role="cell"><svg width="228" height="20" viewBox="0 0 228 20" aria-hidden="true" focusable="false"><path d="M0.0 18.0 L20.7 16.0 L41.5 17.0 L62.2 14.0 L82.9 12.0 L103.6 13.0 L124.4 10.0 L145.1 8.0 L165.8 9.0 L186.5 6.0 L207.3 4.0 L228.0 2.0" fill="none" stroke="#A63D2A" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <div class="c supp z" role="cell">المنتزه · تشطيبات الدلتا</div>
+        <div class="c avail z" role="cell" style="color:#8A6414"><i style="background:#8A6414"></i>كمية محدودة</div>
+      </div>
+      <div class="row" role="row">
+        <div class="c mat" role="rowheader">طوب طفلي مثقب</div><div class="c unit" role="cell">1000 طوبة</div>
+        <div class="c price" role="cell"><bdi dir="ltr">3,150</bdi></div>
+        <div class="c delta" role="cell" style="color:#1F6B4E"><bdi dir="ltr">−1.1%</bdi></div>
+        <div class="c spk" role="cell"><svg width="228" height="20" viewBox="0 0 228 20" aria-hidden="true" focusable="false"><path d="M0.0 2.0 L20.7 4.1 L41.5 3.1 L62.2 6.3 L82.9 8.4 L103.6 7.3 L124.4 10.5 L145.1 12.7 L165.8 11.6 L186.5 14.8 L207.3 16.9 L228.0 18.0" fill="none" stroke="#1F6B4E" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <div class="c supp" role="cell">برج العرب · الطوبجي</div>
+        <div class="c avail" role="cell" style="color:#1F6B4E"><i style="background:#1F6B4E"></i>متوفر</div>
+      </div>
+      <div class="row" role="row">
+        <div class="c mat z" role="rowheader">بلوك أسمنتي 20</div><div class="c unit z" role="cell">م²</div>
+        <div class="c price z" role="cell"><bdi dir="ltr">92</bdi></div>
+        <div class="c delta z" role="cell" style="color:#5F6862"><bdi dir="ltr">0.0%</bdi></div>
+        <div class="c spk z" role="cell"><svg width="228" height="20" viewBox="0 0 228 20" aria-hidden="true" focusable="false"><path d="M0.0 18.0 L20.7 18.0 L41.5 18.0 L62.2 18.0 L82.9 18.0 L103.6 18.0 L124.4 18.0 L145.1 18.0 L165.8 18.0 L186.5 18.0 L207.3 18.0 L228.0 18.0" fill="none" stroke="#5F6862" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <div class="c supp z" role="cell">برج العرب · الطوبجي</div>
+        <div class="c avail z" role="cell" style="color:#1F6B4E"><i style="background:#1F6B4E"></i>متوفر</div>
+      </div>
+      <div class="row" role="row">
+        <div class="c mat" role="rowheader">سيراميك أرضيات 60×60</div><div class="c unit" role="cell">م²</div>
+        <div class="c price" role="cell"><bdi dir="ltr">215</bdi></div>
+        <div class="c delta" role="cell" style="color:#1F6B4E"><bdi dir="ltr">−2.3%</bdi></div>
+        <div class="c spk" role="cell"><svg width="228" height="20" viewBox="0 0 228 20" aria-hidden="true" focusable="false"><path d="M0.0 2.0 L20.7 4.1 L41.5 3.1 L62.2 6.3 L82.9 8.4 L103.6 7.3 L124.4 10.5 L145.1 12.7 L165.8 11.6 L186.5 14.8 L207.3 16.9 L228.0 18.0" fill="none" stroke="#1F6B4E" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <div class="c supp" role="cell">سموحة · كليوباترا</div>
+        <div class="c avail" role="cell" style="color:#5F6862"><i style="background:#5F6862"></i>حسب الطلب</div>
+      </div>
+  </div>
+</main>
+
+<footer class="ftr"><div class="wrap bar">
+  <span>مؤشر البناء · الإسكندرية</span>
+  <span>بيانات استرشادية تُجمع من موردين محليين — لا تُعد عرض سعر</span>
+  <span>تحديث يومي قبل 10 ص · 24 موردًا</span>
+</div></footer>
+</body></html>
