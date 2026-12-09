@@ -1,0 +1,22 @@
+name: add-assets
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode
+        run: |
+          mkdir -p assets-test
+          echo "iVBORw0KGgoAAAANSUhEUgAAAcgAAAAoCAIAAAD18P2LAAAAwElEQVR4nO3YwQkCQRREQVc2O0FDlRWN75vEg4GhKoI+vUMfM3MDoHNfPQBgN8IKEBNWgJiwAsSEFSAmrAAxYQWICStATFgBYsIKEBNWgJiwAsSEFSAmrAAxYQWICStATFgBYsIKEBNWgJiwAsSEFSAmrAAxYQWICStATFgBYsIKEBNWgJiwAsSEFSAmrAAxYQWICStATFgBYuf7e63eALCV8/p9Vm8A2IorACB2vh7P1RsAtnLMzOoNAFtxBQDE/kgTC2NfXdG8AAAAAElFTkSuQmCC" | base64 -d > assets-test/probe.png
+          file assets-test/probe.png
+      - name: commit
+        run: |
+          git config user.name "assets-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add assets-test
+          git commit -m "Add probe asset" || echo nothing
+          git push
